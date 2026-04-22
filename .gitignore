@@ -1,0 +1,6 @@
+# Local environment secrets
+.env
+
+# Scratch folder contents (folder itself is tracked via .gitkeep)
+scratch/*
+!scratch/.gitkeep
